@@ -15,3 +15,5 @@
 ## GitHub Pages
 
 將此專案推送至 GitHub 儲存庫的 `main` 分支，在儲存庫設定中把 Pages 建置來源設為 **GitHub Actions**。之後每次推送至 `main` 都會自動部署。
+
+此為TAICA_生成式AI：文字與圖像生成的原理與實務_國立雲林科技大學衛星課程作業
